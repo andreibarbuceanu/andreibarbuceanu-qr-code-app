@@ -214,3 +214,4 @@ venv/
 env/
 qrapp/
 >>>>>>> b2a1657 (Initial commit - QR code app)
+.DS_Store
